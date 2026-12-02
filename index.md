@@ -9,7 +9,7 @@
 3. I used to play live music where I've toured in Baja California twice, and played with notable artists/bands like [David Ellefson](https://en.wikipedia.org/wiki/David_Ellefson), [Jeff Young](https://en.wikipedia.org/wiki/Jeff_Young), [8 Kalacas](https://www.8kalacas.com), [Jason Cropper](https://en.wikipedia.org/wiki/Jason_Cropper), [Erik Robertson](https://en.wikipedia.org/wiki/Erik_Robertson), [Hemorage](https://www.kqed.org/arts/13966395/hemorage-metal-band-guerrilla-shows-aftershock), and [Afroman](https://en.wikipedia.org/wiki/Afroman)
 4. I've played in variety of bands *credited in publication*
   * [*Standoff*](https://open.spotify.com/artist/4e0998xt6xXiJazhchSfql?si=6dNv-C8DRRiAg_bKQtbNNA)
-  * [*The Currls*](https://open.spotify.com/artist/7AVGhDhHaxKlWLt1NQ7Kal?si=YmHJ6iyvQWWI_vcpOJ61CA)\*
+  * [*The Currls*](https://open.spotify.com/artist/7AVGhDhHaxKlWLt1NQ7Kal?si=YmHJ6iyvQWWI_vcpOJ61CA)
   * Snakehead (Punk)
   * G.I.T.M. (Hip-Hop)
   * [Way II Stoned](https://open.spotify.com/artist/3pEj0JgMXNwhvdNFI0EUnX?si=6Fd1C6XaSueShOLe-FGmJg) 
