@@ -1,3 +1,3 @@
-*look at this * -doog- \n
+*look at this* **doog** 
 
 ![puppy](./doog.png)
