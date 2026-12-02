@@ -1,2 +1,2 @@
 I like sci-fi
-![puppy](https://www.google.com/imgres?q=puppy&imgurl=https%3A%2F%2Fwww.borashvet.com%2Fwp-content%2Fuploads%2F2025%2F11%2F10-essential-tips-for-taking-care-of-your-new-puppy.jpg&imgrefurl=https%3A%2F%2Fwww.borashvet.com%2Fnew-puppy-care-tips%2F&docid=9fk_2So1ExTyAM&tbnid=8QoEVcsJ0nbtIM&vet=12ahUKEwjrgcPa7LKYAxVHIUQIHZGCIlMQnPAOegUIwwEQAA..i&w=540&h=405&hcb=2&ved=2ahUKEwjrgcPa7LKYAxVHIUQIHZGCIlMQnPAOegUIwwEQAA)
+![puppy](./doog.png)
